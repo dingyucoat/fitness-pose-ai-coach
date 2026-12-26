@@ -1,0 +1,469 @@
+训练日期,训练项目,训练时长（分钟）,姿态评分,完成运动的个数,个人状态感受的评分
+2019.07.03,Walking or jogging,30,80,20,优秀
+2019.07.03,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Walking or jogging,60,60,14,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,40,20,一般
+2019.07.04,Gym,60,40,14,一般
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Walking or jogging,120,80,14,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Walking or jogging,30,40,20,一般
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,60,20,20,较差
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Walking or jogging,30,40,10,一般
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Team sport,120,40,14,一般
+2019.07.04,Zumba dance,30,60,10,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Yoga,60,80,6,优秀
+2019.07.04,Walking or jogging,120,60,30,良好
+2019.07.04,Walking or jogging,60,80,30,优秀
+2019.07.04,Yoga,30,80,14,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Gym,30,60,14,良好
+2019.07.04,Walking or jogging,120,60,14,良好
+2019.07.04,Yoga,30,60,6,良好
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Gym,60,60,10,良好
+2019.07.04,Gym,60,40,30,一般
+2019.07.04,Gym,60,80,25,优秀
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Gym,120,60,30,良好
+2019.07.04,Walking or jogging,30,40,6,一般
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,60,60,10,良好
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,40,25,一般
+2019.07.04,Yoga,30,80,6,优秀
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Gym,60,60,14,良好
+2019.07.04,Team sport,60,80,25,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,120,80,14,优秀
+2019.07.04,Team sport,30,80,20,优秀
+2019.07.04,Team sport,120,80,30,优秀
+2019.07.04,Walking or jogging,60,80,20,优秀
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Yoga,30,60,10,良好
+2019.07.04,Team sport,30,80,30,优秀
+2019.07.04,Walking or jogging,30,80,20,优秀
+2019.07.04,Yoga,30,60,6,良好
+2019.07.04,Team sport,60,80,10,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,60,10,良好
+2019.07.04,Yoga,30,100,25,优秀
+2019.07.04,Walking or jogging,120,80,30,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Gym,60,60,6,良好
+2019.07.04,Walking or jogging,120,80,14,优秀
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Walking or jogging,60,80,10,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,60,40,10,一般
+2019.07.04,Swimming,30,60,6,良好
+2019.07.04,Gym,120,60,30,良好
+2019.07.04,Walking or jogging,60,60,25,良好
+2019.07.04,Walking or jogging,30,80,14,优秀
+2019.07.04,Gym,60,80,10,优秀
+2019.07.04,Walking or jogging,60,40,6,一般
+2019.07.04,Gym,60,80,25,优秀
+2019.07.04,Yoga,30,80,30,优秀
+2019.07.04,Walking or jogging,60,80,10,优秀
+2019.07.04,Team sport,120,80,30,优秀
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Yoga,30,60,30,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Walking or jogging,60,80,6,优秀
+2019.07.04,Walking or jogging,60,80,6,优秀
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Gym,30,40,20,一般
+2019.07.04,Team sport,30,60,20,良好
+2019.07.04,Gym,120,100,30,优秀
+2019.07.04,Team sport,120,80,6,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,80,30,优秀
+2019.07.04,Gym,120,60,25,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,25,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,120,60,6,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Swimming,180,100,30,优秀
+2019.07.04,Gym,120,60,30,良好
+2019.07.04,Zumba dance,120,60,30,良好
+2019.07.04,Walking or jogging,30,100,30,优秀
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Yoga,30,60,30,良好
+2019.07.04,Walking or jogging,30,20,6,较差
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Gym,30,60,6,良好
+2019.07.04,Yoga,120,100,25,优秀
+2019.07.04,Walking or jogging,60,100,25,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,60,10,良好
+2019.07.04,Walking or jogging,30,80,20,优秀
+2019.07.04,Gym,60,40,6,一般
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,60,100,20,优秀
+2019.07.04,Swimming,30,60,10,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,30,100,6,优秀
+2019.07.04,Walking or jogging,120,80,30,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Gym,60,60,14,良好
+2019.07.04,Walking or jogging,120,80,25,优秀
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Gym,60,80,6,优秀
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,60,80,25,优秀
+2019.07.04,Gym,60,80,14,优秀
+2019.07.04,Walking or jogging,60,60,14,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Gym,30,80,10,优秀
+2019.07.04,Zumba dance,60,80,6,优秀
+2019.07.04,Walking or jogging,60,100,30,优秀
+2019.07.04,Yoga,60,60,6,良好
+2019.07.04,Walking or jogging,60,100,30,优秀
+2019.07.04,Gym,60,80,25,优秀
+2019.07.04,Walking or jogging,180,100,30,优秀
+2019.07.04,Walking or jogging,60,60,10,良好
+2019.07.04,Walking or jogging,30,40,20,一般
+2019.07.04,Team sport,60,80,25,优秀
+2019.07.04,Walking or jogging,60,60,25,良好
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Gym,120,60,20,良好
+2019.07.04,Team sport,120,60,14,良好
+2019.07.04,Gym,60,80,10,优秀
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Team sport,120,60,6,良好
+2019.07.04,Walking or jogging,60,20,10,较差
+2019.07.04,Walking or jogging,60,60,14,良好
+2019.07.04,Yoga,30,80,20,优秀
+2019.07.04,Walking or jogging,60,80,14,优秀
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Team sport,30,60,6,良好
+2019.07.04,Gym,30,60,10,良好
+2019.07.04,Gym,120,60,25,良好
+2019.07.04,Gym,60,60,25,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Yoga,120,60,14,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Gym,30,80,10,优秀
+2019.07.04,Walking or jogging,60,40,14,一般
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,60,100,25,优秀
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Zumba dance,30,20,20,较差
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Swimming,60,60,20,良好
+2019.07.04,Gym,60,60,10,良好
+2019.07.04,Gym,30,80,30,优秀
+2019.07.04,Walking or jogging,60,100,14,优秀
+2019.07.04,Walking or jogging,60,40,6,一般
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Walking or jogging,60,60,30,良好
+2019.07.04,Gym,120,60,10,良好
+2019.07.04,Gym,60,80,30,优秀
+2019.07.04,Walking or jogging,60,80,10,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,60,100,20,优秀
+2019.07.04,Walking or jogging,60,40,14,一般
+2019.07.04,Walking or jogging,30,80,6,优秀
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Gym,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Yoga,30,60,30,良好
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Walking or jogging,60,60,14,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,60,80,10,优秀
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Zumba dance,30,80,20,优秀
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Gym,60,60,6,良好
+2019.07.04,Walking or jogging,30,80,20,优秀
+2019.07.04,Walking or jogging,60,60,14,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Yoga,60,40,20,一般
+2019.07.04,Walking or jogging,60,60,30,良好
+2019.07.04,Walking or jogging,60,60,10,良好
+2019.07.04,Team sport,60,80,14,优秀
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,80,20,优秀
+2019.07.04,Walking or jogging,30,60,25,良好
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Gym,30,60,10,良好
+2019.07.04,Walking or jogging,120,80,25,优秀
+2019.07.04,Walking or jogging,30,80,30,优秀
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,30,60,14,良好
+2019.07.04,Walking or jogging,30,60,30,良好
+2019.07.04,Gym,60,40,14,一般
+2019.07.04,Gym,120,100,6,优秀
+2019.07.04,Walking or jogging,30,80,10,优秀
+2019.07.04,Walking or jogging,60,60,6,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,30,100,20,优秀
+2019.07.04,Gym,60,60,30,良好
+2019.07.04,Yoga,30,60,25,良好
+2019.07.04,Walking or jogging,30,60,6,良好
+2019.07.04,Yoga,30,60,6,良好
+2019.07.04,Yoga,60,60,30,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,30,60,10,良好
+2019.07.04,Walking or jogging,60,80,30,优秀
+2019.07.04,Walking or jogging,30,60,20,良好
+2019.07.04,Walking or jogging,180,100,30,优秀
+2019.07.04,Walking or jogging,30,80,25,优秀
+2019.07.04,Yoga,30,20,20,较差
+2019.07.04,Walking or jogging,120,60,10,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Gym,60,40,6,一般
+2019.07.05,Yoga,60,60,6,良好
+2019.07.05,Team sport,60,60,6,良好
+2019.07.05,Walking or jogging,120,80,14,优秀
+2019.07.05,Yoga,30,60,6,良好
+2019.07.05,Gym,60,40,6,一般
+2019.07.05,Walking or jogging,60,60,14,良好
+2019.07.05,Walking or jogging,60,80,25,优秀
+2019.07.05,Gym,120,60,25,良好
+2019.07.05,Walking or jogging,60,60,14,良好
+2019.07.05,Walking or jogging,60,60,25,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,60,80,25,优秀
+2019.07.05,Gym,60,60,14,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,120,60,14,良好
+2019.07.05,Walking or jogging,30,60,14,良好
+2019.07.05,Walking or jogging,60,60,10,良好
+2019.07.05,Team sport,60,60,10,良好
+2019.07.05,Walking or jogging,120,80,6,优秀
+2019.07.05,Gym,60,60,14,良好
+2019.07.05,Swimming,30,80,14,优秀
+2019.07.05,Walking or jogging,30,60,25,良好
+2019.07.05,Zumba dance,60,40,6,一般
+2019.07.05,Lifting weights,120,60,25,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,60,30,良好
+2019.07.05,Gym,120,80,25,优秀
+2019.07.05,Walking or jogging,120,60,25,良好
+2019.07.05,Walking or jogging,60,80,14,优秀
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,60,40,14,一般
+2019.07.05,Gym,120,80,30,优秀
+2019.07.05,Walking or jogging,30,60,20,良好
+2019.07.05,Walking or jogging,180,100,30,优秀
+2019.07.05,Gym,60,60,30,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,60,60,14,良好
+2019.07.05,Team sport,120,60,10,良好
+2019.07.05,Walking or jogging,30,80,6,优秀
+2019.07.05,Team sport,120,60,14,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Gym,120,60,30,良好
+2019.07.05,Gym,60,80,14,优秀
+2019.07.05,Walking or jogging,120,60,30,良好
+2019.07.05,Team sport,60,60,10,良好
+2019.07.05,Team sport,60,100,25,优秀
+2019.07.05,Walking or jogging,30,80,25,优秀
+2019.07.05,Walking or jogging,30,80,10,优秀
+2019.07.05,Walking or jogging,120,60,30,良好
+2019.07.05,Walking or jogging,60,60,14,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Walking or jogging,30,40,10,一般
+2019.07.05,Yoga,30,60,14,良好
+2019.07.05,Walking or jogging,120,100,25,优秀
+2019.07.05,Walking or jogging,30,40,20,一般
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,60,14,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Walking or jogging,60,80,10,优秀
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,80,14,优秀
+2019.07.05,Walking or jogging,30,60,20,良好
+2019.07.05,Walking or jogging,60,60,14,良好
+2019.07.05,Walking or jogging,60,80,25,优秀
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Gym,120,60,6,良好
+2019.07.05,Walking or jogging,60,100,14,优秀
+2019.07.05,Walking or jogging,60,80,6,优秀
+2019.07.05,Walking or jogging,120,80,6,优秀
+2019.07.05,Gym,30,80,6,优秀
+2019.07.05,Walking or jogging,120,100,30,优秀
+2019.07.05,Walking or jogging,120,60,30,良好
+2019.07.05,Walking or jogging,30,80,10,优秀
+2019.07.05,Walking or jogging,30,40,20,一般
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Team sport,60,60,30,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,120,80,25,优秀
+2019.07.05,Walking or jogging,30,80,6,优秀
+2019.07.05,Gym,120,80,30,优秀
+2019.07.05,Walking or jogging,30,80,10,优秀
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,60,60,25,良好
+2019.07.05,Walking or jogging,60,60,10,良好
+2019.07.05,Walking or jogging,30,60,20,良好
+2019.07.05,Walking or jogging,30,60,30,良好
+2019.07.05,Walking or jogging,30,60,20,良好
+2019.07.05,Walking or jogging,30,80,10,优秀
+2019.07.05,Gym,120,80,14,优秀
+2019.07.05,Team sport,30,60,30,良好
+2019.07.05,Gym,60,40,25,一般
+2019.07.05,Walking or jogging,30,40,20,一般
+2019.07.05,Walking or jogging,120,40,20,一般
+2019.07.05,Swimming,180,60,25,良好
+2019.07.05,Walking or jogging,30,100,20,优秀
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,120,60,20,良好
+2019.07.05,Walking or jogging,60,80,6,优秀
+2019.07.05,Swimming,60,60,20,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,60,100,6,优秀
+2019.07.05,Team sport,60,60,25,良好
+2019.07.05,Walking or jogging,30,60,20,良好
+2019.07.05,Gym,120,60,10,良好
+2019.07.05,Yoga,30,60,20,良好
+2019.07.05,Zumba dance,30,60,20,良好
+2019.07.05,Team sport,60,60,10,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Gym,60,80,6,优秀
+2019.07.05,Walking or jogging,60,80,6,优秀
+2019.07.05,Walking or jogging,60,80,14,优秀
+2019.07.05,Walking or jogging,60,60,6,良好
+2019.07.05,Walking or jogging,60,80,25,优秀
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,80,30,优秀
+2019.07.05,Walking or jogging,60,60,10,良好
+2019.07.05,Walking or jogging,30,80,25,优秀
+2019.07.05,Walking or jogging,60,60,30,良好
+2019.07.05,Gym,60,60,6,良好
+2019.07.05,Walking or jogging,60,60,10,良好
+2019.07.05,Walking or jogging,30,80,14,优秀
+2019.07.05,Gym,60,80,25,优秀
+2019.07.05,Yoga,60,80,30,优秀
+2019.07.05,Walking or jogging,120,60,10,良好
+2019.07.05,Walking or jogging,30,40,6,一般
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Walking or jogging,30,60,10,良好
+2019.07.05,Walking or jogging,60,80,14,优秀
+2019.07.05,Walking or jogging,30,100,14,优秀
+2019.07.05,Zumba dance,60,60,10,良好
+2019.07.05,Walking or jogging,30,60,6,良好
+2019.07.05,Team sport,30,60,20,良好
+2019.07.05,Walking or jogging,30,80,14,优秀
+2019.07.06,Gym,30,40,10,一般
+2019.07.06,Gym,30,40,10,一般
+2019.07.06,Walking or jogging,30,60,6,良好
+2019.07.06,Gym,30,60,14,良好
+2019.07.06,Walking or jogging,60,80,14,优秀
+2019.07.06,Walking or jogging,30,60,20,良好
+2019.07.06,Walking or jogging,30,60,6,良好
+2019.07.06,Walking or jogging,120,80,25,优秀
+2019.07.06,Walking or jogging,30,40,6,一般
+2019.07.06,Walking or jogging,120,60,6,良好
+2019.07.06,Walking or jogging,60,100,6,优秀
+2019.07.06,Walking or jogging,30,60,14,良好
+2019.07.06,Gym,30,60,6,良好
+2019.07.06,Walking or jogging,30,60,30,良好
+2019.07.06,Walking or jogging,30,80,10,优秀
+2019.07.06,Yoga,30,60,25,良好
+2019.07.06,Walking or jogging,120,80,6,优秀
+2019.07.06,Walking or jogging,60,100,30,优秀
+2019.07.06,Walking or jogging,60,100,30,优秀
+2019.07.06,Swimming,120,60,10,良好
+2019.07.06,Team sport,120,80,14,优秀
+2019.07.06,Zumba dance,60,60,14,良好
+2019.07.06,Walking or jogging,30,80,14,优秀
+2019.07.06,Walking or jogging,180,100,30,优秀
+2019.07.06,Walking or jogging,30,80,20,优秀
+2019.07.06,Walking or jogging,60,80,10,优秀
+2019.07.06,Walking or jogging,30,60,14,良好
+2019.07.06,Walking or jogging,60,60,25,良好
+2019.07.06,Team sport,60,80,25,优秀
+2019.07.06,Walking or jogging,30,80,10,优秀
+2019.07.06,Walking or jogging,30,80,10,优秀
+2019.07.06,Walking or jogging,60,60,14,良好
+2019.07.06,Yoga,30,60,10,良好
+2019.07.06,Yoga,30,60,14,良好
+2019.07.06,Walking or jogging,30,80,30,优秀
+2019.07.06,Walking or jogging,60,60,6,良好
+2019.07.06,Walking or jogging,30,60,30,良好
+2019.07.06,Walking or jogging,30,60,20,良好
+2019.07.06,Walking or jogging,30,60,6,良好
+2019.07.07,Walking or jogging,30,60,6,良好
+2019.07.07,Team sport,60,80,30,优秀
+2019.07.07,Zumba dance,60,80,30,优秀
+2019.07.07,Walking or jogging,30,60,6,良好
+2019.07.07,Walking or jogging,30,60,10,良好
+2019.07.07,Gym,60,60,25,良好
+2019.07.07,Walking or jogging,30,40,14,一般
+2019.07.07,Gym,60,60,10,良好
+2019.07.08,Walking or jogging,60,60,6,良好
+2019.07.08,Walking or jogging,30,80,10,优秀
+2019.07.08,Walking or jogging,30,40,6,一般
+2019.07.08,Walking or jogging,120,40,6,一般
+2019.07.09,Walking or jogging,60,60,14,良好
+2019.07.09,Walking or jogging,120,80,25,优秀
+2019.07.09,Gym,120,80,25,优秀
+2019.07.09,Walking or jogging,30,80,14,优秀
+2019.07.09,Walking or jogging,30,80,6,优秀
+2019.07.09,Walking or jogging,30,80,6,优秀
+2019.07.09,Walking or jogging,30,80,6,优秀
+2019.07.09,Walking or jogging,30,80,6,优秀
+2019.07.09,Walking or jogging,120,60,14,良好
+2019.07.12,Walking or jogging,30,80,6,优秀
+2019.07.15,Walking or jogging,30,60,14,良好

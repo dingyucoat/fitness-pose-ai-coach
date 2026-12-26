@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 环境变量与本地配置
+.env
+.env.*
+*.local
+
+# 运行时产物：标注后的结果视频（体积大，可由 input/video 复现）
+output/
+input/video/
+讲解视频.mp4
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
