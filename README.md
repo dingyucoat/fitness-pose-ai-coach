@@ -110,7 +110,7 @@ fitness-pose-ai-coach/
 ├── screenshots/                    # 运行截图（README 预览用）
 ├── AI使用记录.md                   # 开发过程中 AI 辅助解决的问题与采纳方式
 ├── 数据来源说明.md                 # 数据来源、数据清洗与脱敏说明
-├── 项目说明书.docx / .pdf          # 课程项目说明书
+├── 项目说明书.docx / .pdf          # 项目说明书（需求分析、系统设计与实现）
 ├── README.md
 └── LICENSE
 ```
@@ -280,8 +280,7 @@ python ollama_api.py report      # 基于 data/fitness_records.csv 直接生成�
 
 ## 👤 作者
 
-**丁瑜** · 上海体育大学 数据科学与大数据技术专业
-课程：Python + 数据可视化 期末大作业
+**dingyucoat**（GitHub）
 
 ## 📜 License
 
